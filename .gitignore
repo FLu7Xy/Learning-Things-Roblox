@@ -1,0 +1,19 @@
+# Wally packages (generated)
+Packages/
+
+# Rojo sourcemap (generated)
+sourcemap.json
+
+# VS Code settings
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Roblox place files
+*.rbxl
+*.rbxlx
+
+# Logs
+*.log

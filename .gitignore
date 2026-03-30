@@ -1,8 +1,13 @@
 # Wally packages (generated)
 Packages/
+ServerPackages/
 
 # Rojo sourcemap (generated)
 sourcemap.json
+
+#Aftman / Rokit
+aftman.toml
+rokit.lock
 
 # VS Code settings
 .vscode/
@@ -14,6 +19,14 @@ Thumbs.db
 # Roblox place files
 *.rbxl
 *.rbxlx
+*.rbxm
+*.rbxmx
 
 # Logs
 *.log
+
+# Temp files
+*.log
+*.tmp
+*.temp
+*.cache
